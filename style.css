@@ -1,0 +1,10 @@
+img {
+    width:200px;
+}
+body {
+    text-align:justify;
+    background-color: brown;
+    color:antiquewhite ;
+    border-color: blueviolet;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
